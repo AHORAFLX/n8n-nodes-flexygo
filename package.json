@@ -1,0 +1,69 @@
+{
+  "name": "n8n-nodes-flexygo",
+  "version": "0.1.5",
+  "description": "n8n community node to integrate with Flexygo low-code platform APIs. Supports CRUD operations, views, processes, and user context while respecting permissions.",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "flexygo",
+    "low-code",
+    "api",
+    "automation"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/AHORAFLX/n8n-nodes-flexygo#readme",
+  "author": {
+    "name": "AHORAFLX"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AHORAFLX/n8n-nodes-flexygo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AHORAFLX/n8n-nodes-flexygo/issues"
+  },
+  "engines": {
+    "node": ">=18.10",
+    "pnpm": ">=9.1"
+  },
+  "packageManager": "pnpm@9.1.4",
+  "scripts": {
+    "build": "tsc && gulp build:icons",
+    "dev": "tsc --watch",
+    "format": "prettier nodes credentials --write",
+    "lint": "eslint nodes/**/*.ts credentials/**/*.ts",
+    "lintfix": "eslint nodes/**/*.ts credentials/**/*.ts --fix",
+    "test": "jest --testPathIgnorePatterns=integration",
+    "test:watch": "jest --watch --testPathIgnorePatterns=integration",
+    "test:coverage": "jest --coverage --testPathIgnorePatterns=integration",
+    "test:integration": "jest --testMatch=\"**/*.integration.test.ts\"",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/FlexgygoApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Flexygo/Flexygo.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@typescript-eslint/parser": "^7.15.0",
+    "eslint": "^8.56.0",
+    "eslint-plugin-n8n-nodes-base": "^1.16.1",
+    "gulp": "^4.0.2",
+    "jest": "^29.7.0",
+    "n8n-workflow": "*",
+    "prettier": "^3.3.2",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.5.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}

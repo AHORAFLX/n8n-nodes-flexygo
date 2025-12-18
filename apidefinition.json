@@ -1,0 +1,556 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "Flexygo Web API",
+    "version": "8.5.38.1"
+  },
+  "host": "teamcitynet",
+  "basePath": "/flexygotest/webapi",
+  "schemes": [
+    "http"
+  ],
+  "paths": {
+    "/list/{objectname}": {
+      "get": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Get object data",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "objectname",
+            "description": "Entity object name to get data.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "filter",
+            "description": "Where Sentence to filter the list",
+            "type": "string",
+            "allowEmptyValue": true
+          },
+          {
+            "in": "query",
+            "name": "page",
+            "description": "Page Position",
+            "type": "integer",
+            "default": 0,
+            "allowEmptyValue": true
+          },
+          {
+            "in": "query",
+            "name": "pageSize",
+            "description": "Number of rows per page",
+            "type": "integer",
+            "default": 5000,
+            "allowEmptyValue": true
+          },
+          {
+            "in": "query",
+            "name": "orderBy",
+            "description": "Order By sentence to get rows sorted",
+            "type": "string",
+            "allowEmptyValue": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      }
+    },
+    "/list/{objectname}/{viewname}": {
+      "get": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Get data using flexygo view.",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "objectname",
+            "description": "Entity object name to get data.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "path",
+            "name": "viewname",
+            "description": "Flexygo view name to get data.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "filter",
+            "description": "Where Sentence to filter the list",
+            "type": "string",
+            "allowEmptyValue": true
+          },
+          {
+            "in": "query",
+            "name": "page",
+            "description": "Page Position",
+            "type": "integer",
+            "default": 0,
+            "allowEmptyValue": true
+          },
+          {
+            "in": "query",
+            "name": "pageSize",
+            "description": "Number of rows per page",
+            "type": "integer",
+            "default": 5000,
+            "allowEmptyValue": true
+          },
+          {
+            "in": "query",
+            "name": "orderBy",
+            "description": "Order By sentence to get rows sorted",
+            "type": "string",
+            "allowEmptyValue": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      }
+    },
+    "/schema/{objectname}": {
+      "get": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Get data schema from flexygo entity.",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "objectname",
+            "description": "Entity object name to get data schema.",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      }
+    },
+    "/schema/{objectname}/{viewname}": {
+      "get": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Get data schema from flexygo view.",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "objectname",
+            "description": "Entity object name to get data schema.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "path",
+            "name": "viewname",
+            "description": "Flexygo view name to get data schema.",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      }
+    },
+    "/object/{objectname}": {
+      "get": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Get object data using filter param",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "objectname",
+            "description": "Entity object name to get data.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "filter",
+            "description": "Where Sentence to filter the object",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Insert new object in database",
+        "consumes": [
+          "application/json"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "objectname",
+            "description": "Entity object name to insert data.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "body",
+            "name": "body",
+            "schema": {
+              "type": "object",
+              "example": "{\"FieldOne\":1,\"FieldTwo\":\"ValueString\"}"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Update object data using filter param",
+        "consumes": [
+          "application/json"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "objectname",
+            "description": "Entity object name to get data.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "filter",
+            "description": "Where Sentence to filter the object",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "body",
+            "name": "body",
+            "schema": {
+              "type": "object",
+              "example": "{\"FieldOne\":1,\"FieldTwo\":\"ValueString\"}"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Delete object data using filter param",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "objectname",
+            "description": "Entity object name to delete data.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "filter",
+            "description": "Where Sentence to filter the object",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      }
+    },
+    "/object/{objectname}/{id}": {
+      "get": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Get object data using ID",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "objectname",
+            "description": "Entity object name to get data.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "path",
+            "name": "id",
+            "description": "Object ID",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Update object data using ID",
+        "consumes": [
+          "application/json"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "objectname",
+            "description": "Entity object name to update data.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "path",
+            "name": "id",
+            "description": "Object ID",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "body",
+            "name": "body",
+            "schema": {
+              "type": "object",
+              "example": "{\"FieldOne\":1,\"FieldTwo\":\"ValueString\"}"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Delete object data using ID",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "objectname",
+            "description": "Entity object name to delete data.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "path",
+            "name": "id",
+            "description": "Object ID",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      }
+    },
+    "/exec/{processname}": {
+      "post": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Execute flexygo process without object",
+        "consumes": [
+          "application/json"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "processname",
+            "description": "Process Name in flexygo processes repository.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "body",
+            "name": "body",
+            "schema": {
+              "type": "object",
+              "example": "{\"FieldOne\":1,\"FieldTwo\":\"ValueString\"}"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      }
+    },
+    "/exec/{processname}/{objectname}": {
+      "post": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Execute flexygo process with object using filter param",
+        "consumes": [
+          "application/json"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "processname",
+            "description": "Process Name in flexygo processes repository.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "path",
+            "name": "objectname",
+            "description": "Entity object name to delete data.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "filter",
+            "description": "Where Sentence to filter the object",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "body",
+            "name": "body",
+            "schema": {
+              "type": "object",
+              "example": "{\"FieldOne\":1,\"FieldTwo\":\"ValueString\"}"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      }
+    },
+    "/exec/{processname}/{objectname}/{id}": {
+      "post": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Execute flexygo process with object using ID",
+        "consumes": [
+          "application/json"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "processname",
+            "description": "Process Name in flexygo processes repository.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "path",
+            "name": "objectname",
+            "description": "Entity object name to delete data.",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "path",
+            "name": "id",
+            "description": "Object ID",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "body",
+            "name": "body",
+            "schema": {
+              "type": "object",
+              "example": "{\"FieldOne\":1,\"FieldTwo\":\"ValueString\"}"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      }
+    },
+    "/context": {
+      "get": {
+        "tags": [
+          "Generic Definition"
+        ],
+        "summary": "Get context vars of current user",
+        "responses": {
+          "200": {
+            "description": "Ok"
+          }
+        }
+      }
+    }
+  },
+  "securityDefinitions": {
+    "bearerAuth": {
+      "type": "oauth2",
+      "flow": "password",
+      "tokenUrl": "http://teamcitynet/flexygotest/token"
+    }
+  },
+  "tags": [
+    {
+      "name": "Generic Definition",
+      "description": "Flexygo Generic Api Definition"
+    },
+    {
+      "name": "Logo",
+      "description": ""
+    },
+    {
+      "name": "aadURL",
+      "description": ""
+    }
+  ],"security": [{"bearerAuth": []}]
+}

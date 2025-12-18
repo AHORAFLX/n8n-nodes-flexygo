@@ -1,0 +1,25 @@
+node_modules
+dist
+
+# Compiled output
+*.js.map
+
+# Package tarballs
+*.tgz
+
+# IDE
+.idea
+.vscode
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+.DS_Store
+*.log

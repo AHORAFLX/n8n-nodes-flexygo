@@ -1,8 +1,10 @@
-# n8n-nodes-flexygo
+# n8n-nodes-flexygo v1.0.0
 
 ![n8n.io - Workflow Automation](https://raw.githubusercontent.com/n8n-io/n8n/master/assets/n8n-logo.png)
 
 This is an n8n community node package that enables integration with any API from solutions developed with [Flexygo](https://flexygo.com) low-code platform.
+
+> **Version 1.0.0** - First stable release with full CRUD support, schema operations, process execution, and OAuth2 authentication with automatic token refresh.
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/reference/license/) workflow automation platform.
 
@@ -91,7 +93,7 @@ The node handles OAuth2 authentication automatically, including token refresh.
 
 ## Resources
 
-- [Flexygo Documentation](https://flexygo.com/docs)
+- [Flexygo Documentation](https://docs.flexygo.com/)
 - [n8n Community Nodes Documentation](https://docs.n8n.io/integrations/community-nodes/)
 - [Report Issues](https://github.com/AHORAFLX/n8n-nodes-flexygo/issues)
 

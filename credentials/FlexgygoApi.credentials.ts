@@ -10,7 +10,7 @@ import {
 export class FlexgygoApi implements ICredentialType {
 	name = 'flexgygoApi';
 	displayName = 'Flexygo';
-	documentationUrl = 'https://flexygo.com/docs';
+	documentationUrl = 'https://docs.flexygo.com';
 	properties: INodeProperties[] = [
 		{
 			displayName: 'Base URL',

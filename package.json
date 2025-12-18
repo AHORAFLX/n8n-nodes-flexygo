@@ -1,14 +1,17 @@
 {
   "name": "n8n-nodes-flexygo",
-  "version": "0.1.5",
-  "description": "n8n community node to integrate with Flexygo low-code platform APIs. Supports CRUD operations, views, processes, and user context while respecting permissions.",
+  "version": "1.0.0",
+  "description": "n8n community node to integrate with Flexygo low-code platform APIs. Supports CRUD operations, views, processes, schemas, and user context while respecting permissions.",
   "keywords": [
     "n8n-community-node-package",
     "n8n",
     "flexygo",
     "low-code",
     "api",
-    "automation"
+    "automation",
+    "workflow",
+    "integration",
+    "crud"
   ],
   "license": "MIT",
   "homepage": "https://github.com/AHORAFLX/n8n-nodes-flexygo#readme",
